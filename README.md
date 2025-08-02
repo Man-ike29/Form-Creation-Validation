@@ -1,6 +1,6 @@
-# Form Creation Validation & User Data Display
+# Form Creation Validation, User Data Display & To-Do List
 
-A collection of web applications demonstrating form validation and API data fetching using HTML, CSS, and JavaScript.
+A collection of interactive web applications demonstrating form validation, API data fetching, and advanced DOM manipulation using HTML, CSS, and JavaScript.
 
 ## Projects Included
 
@@ -17,6 +17,13 @@ A collection of web applications demonstrating form validation and API data fetc
 - **Error Handling**: Shows error messages for failed API requests
 - **Loading States**: Provides user feedback during data loading
 
+### 3. To-Do List Application
+- **Add Tasks**: Users can add new tasks to their to-do list
+- **Remove Tasks**: Each task has a remove button for deletion
+- **Dynamic DOM Manipulation**: Tasks are created and removed dynamically
+- **Keyboard Support**: Tasks can be added by pressing Enter key
+- **Input Validation**: Prevents adding empty tasks
+
 ## Files
 
 ### Registration Form Application
@@ -28,6 +35,11 @@ A collection of web applications demonstrating form validation and API data fetc
 - `fetch-data.html` - HTML structure for displaying user data
 - `fetch-data.css` - CSS styling for the user list interface
 - `fetch-data.js` - JavaScript functionality for API data fetching
+
+### To-Do List Application
+- `todo.html` - HTML structure for the to-do list interface
+- `todo-styles.css` - CSS styling for the to-do list and tasks
+- `todo-script.js` - JavaScript functionality for task management
 
 ## How to Use
 
@@ -43,11 +55,19 @@ A collection of web applications demonstrating form validation and API data fetc
 3. View the list of user names fetched from JSONPlaceholder
 4. If there's an error, an error message will be displayed
 
+### To-Do List
+1. Open `todo.html` in a web browser
+2. Enter a task in the input field
+3. Click "Add Task" or press Enter to add the task
+4. Click "Remove" button next to any task to delete it
+5. Tasks are displayed in a clean, organized list
+
 ## Validation Rules
 
 - **Username**: Minimum 3 characters
 - **Email**: Must include '@' and '.' symbols
 - **Password**: Minimum 8 characters
+- **Tasks**: Cannot be empty or contain only whitespace
 
 ## JavaScript Features
 
@@ -63,6 +83,14 @@ A collection of web applications demonstrating form validation and API data fetc
 - Dynamic DOM manipulation to display user list
 - Loading states and error messages
 
+### To-Do List Features
+- `addTask()` function for creating new tasks
+- Advanced DOM manipulation with `createElement()` and `appendChild()`
+- Event listeners for both click and keypress events
+- Dynamic task removal with onclick event handlers
+- Input validation and user feedback with alerts
+- DOMContentLoaded event handling
+
 ## Technologies Used
 
 - HTML5
@@ -70,3 +98,4 @@ A collection of web applications demonstrating form validation and API data fetc
 - Vanilla JavaScript (ES6+)
 - Fetch API
 - JSONPlaceholder API (https://jsonplaceholder.typicode.com/users)
+- Advanced DOM Manipulation
